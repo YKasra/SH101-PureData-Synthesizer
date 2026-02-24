@@ -2,6 +2,8 @@
 
 A full-featured software synthesizer modeled after the classic Roland SH-101, built entirely in Pure Data (Pd). Recreates the complete analog signal chain: oscillator, filter, amplifier, envelope, and modulation — all from scratch using DSP primitives. Built as a course project for BA Sound Technology at Azad University of Tehran.
 
+![SH-101 Synthesizer Patch](https://iili.io/qKgX18x.md.png)
+
 ---
 
 ## What It Does
